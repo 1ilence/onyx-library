@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-21T03:13:03Z",
+    "updated":  "2026-12-22T03:01:36Z",
     "launcher":  {
                      "version":  "1.0.1",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.0.1/Onyx.zip",
@@ -20,13 +20,41 @@
                                    "2–4 jugadores"
                                ],
                       "description":  "Maqueta base del sistema multijugador. Creás una sala con tu nombre, compartís el código y tus amigos aparecen en el lobby en tiempo real.\n\nConexión por Unity Relay: no hace falta abrir puertos ni compartir IP.",
-                      "version":  "1.0.0",
-                      "released":  "2026-12-21T03:13:03Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/mpframework-v1.0.0/mpframework-1.0.0.zip",
-                      "sha256":  "265c2da78e0f32cafd99324ef9955c885620eee30102759434661c00abce7183",
-                      "size":  36206877,
+                      "version":  "1.0.1",
+                      "released":  "2026-12-22T03:01:36Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/mpframework-v1.0.1/mpframework-1.0.1.zip",
+                      "sha256":  "3d3cecbfee5b6508774cf6cba6b7cc78342db7fdf0d147e4b2b25bfbd8f352b2",
+                      "size":  36207059,
                       "exe":  "MPFramework.exe",
-                      "notes":  "Primera version de prueba: crear sala, unirse por codigo y ver a todos en el lobby.",
+                      "notes":  "• Versión de prueba del historial",
+                      "changelog":  [
+                                        {
+                                            "version":  "1.0.1",
+                                            "released":  "2026-12-22T03:01:36Z",
+                                            "stage":  "C:\\ByfallGame\\MPFramework\\Publish\\stage",
+                                            "breaksOnline":  false,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Versión de prueba del historial"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
+                                        {
+                                            "version":  "1.0.0",
+                                            "released":  "2026-12-21T03:13:03Z",
+                                            "stage":  "",
+                                            "breaksOnline":  false,
+                                            "notes":  "Primera version de prueba: crear sala, unirse por codigo y ver a todos en el lobby.",
+                                            "news":  [
+
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        }
+                                    ],
                       "art":  {
                                   "from":  "#1d2a52",
                                   "to":  "#07080c",
