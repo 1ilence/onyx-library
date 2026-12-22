@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-22T05:47:18Z",
+    "updated":  "2026-12-22T22:49:05Z",
     "launcher":  {
                      "version":  "1.3.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.3.0/Onyx.zip",
@@ -64,22 +64,37 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Por ahora, solo la sala online con código.",
+                      "subtitle":  "Boxeo 1 contra 1. Por ahora, el menú y el ring, solo o con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora solo está la sala online: creás una sala, compartís el código y tu amigo se une. Todavía no hay pelea.",
-                      "version":  "0.1.0",
-                      "released":  "2026-12-22T05:47:18Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.1.0/knockoutlegends-0.1.0.zip",
-                      "sha256":  "8fd2f2842c887123838683f37d78c9c54299bcaf89369c8893581a91b7e8f05d",
-                      "size":  36224071,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podís entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Todavía no hay pelea: los peleadores llegan en la próxima versión.",
+                      "version":  "0.2.0",
+                      "released":  "2026-12-22T22:49:05Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.2.0/knockoutlegends-0.2.0.zip",
+                      "sha256":  "459d3ad021d3303b3cd0df4ca370bc16eb125bf256250e7d9bd08f23f14ca5f6",
+                      "size":  37714698,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Todavía sin pelea: el ring llega en la próxima versión.\n• Primera versión de Knockout Legends\n• Sala online con código: crear y unirse",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.2.0. Si tu amigo tiene la 0.1.0, no van a poder jugar juntos: que abra Onyx y toque Actualizar en Knockout Legends.\n\nTodavía sin peleadores: llegan en la próxima versión.\n• Menú principal: Jugar solo y Jugar online\n• Ring de boxeo\n• Jugar solo funciona sin internet",
                       "changelog":  [
+                                        {
+                                            "version":  "0.2.0",
+                                            "released":  "2026-12-22T22:49:05Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.2.0. Si tu amigo tiene la 0.1.0, no van a poder jugar juntos: que abra Onyx y toque Actualizar en Knockout Legends.\n\nTodavía sin peleadores: llegan en la próxima versión.",
+                                            "news":  [
+                                                         "Menú principal: Jugar solo y Jugar online",
+                                                         "Ring de boxeo",
+                                                         "Jugar solo funciona sin internet"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.1.0",
                                             "released":  "2026-12-22T05:47:18Z",
