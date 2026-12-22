@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-22T03:01:36Z",
+    "updated":  "2026-12-22T05:47:18Z",
     "launcher":  {
                      "version":  "1.2.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.2.0/Onyx.zip",
@@ -59,6 +59,46 @@
                                   "from":  "#1d2a52",
                                   "to":  "#07080c",
                                   "glow":  "#6f8cff"
+                              }
+                  },
+                  {
+                      "id":  "knockoutlegends",
+                      "title":  "Knockout Legends",
+                      "subtitle":  "Boxeo 1 contra 1. Por ahora, solo la sala online con código.",
+                      "genre":  "Boxeo",
+                      "tags":  [
+                                   "Pelea",
+                                   "Online",
+                                   "1 contra 1"
+                               ],
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora solo está la sala online: creás una sala, compartís el código y tu amigo se une. Todavía no hay pelea.",
+                      "version":  "0.1.0",
+                      "released":  "2026-12-22T05:47:18Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.1.0/knockoutlegends-0.1.0.zip",
+                      "sha256":  "8fd2f2842c887123838683f37d78c9c54299bcaf89369c8893581a91b7e8f05d",
+                      "size":  36224071,
+                      "exe":  "KnockoutLegends.exe",
+                      "notes":  "Todavía sin pelea: el ring llega en la próxima versión.\n• Primera versión de Knockout Legends\n• Sala online con código: crear y unirse",
+                      "changelog":  [
+                                        {
+                                            "version":  "0.1.0",
+                                            "released":  "2026-12-22T05:47:18Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  false,
+                                            "notes":  "Todavía sin pelea: el ring llega en la próxima versión.",
+                                            "news":  [
+                                                         "Primera versión de Knockout Legends",
+                                                         "Sala online con código: crear y unirse"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        }
+                                    ],
+                      "art":  {
+                                  "from":  "#5a0f12",
+                                  "to":  "#07080c",
+                                  "glow":  "#ff3b3b"
                               }
                   }
               ]
