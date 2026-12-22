@@ -71,7 +71,7 @@
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podís entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Todavía no hay pelea: los peleadores llegan en la próxima versión.",
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Todavía no hay pelea: los peleadores llegan en la próxima versión.",
                       "version":  "0.2.0",
                       "released":  "2026-12-22T22:49:05Z",
                       "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.2.0/knockoutlegends-0.2.0.zip",
