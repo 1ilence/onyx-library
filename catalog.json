@@ -3,10 +3,10 @@
     "store":  "Onyx",
     "updated":  "2026-12-22T22:49:05Z",
     "launcher":  {
-                     "version":  "1.3.0",
-                     "url":  "https://github.com/1ilence/onyx/releases/download/v1.3.0/Onyx.zip",
-                     "sha256":  "083a3a1f0518f43a50f98b837630ea75d73fc92d783eba891e74511e8b06d20a",
-                     "released":  "2026-12-22T21:25:28Z"
+                     "version":  "1.4.0",
+                     "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
+                     "sha256":  "b2c150a60258f840faf6bb6867563a8b6d306a50a78e80bc562ebcc0253551ef",
+                     "released":  "2026-12-23T00:26:04Z"
                  },
     "games":  [
                   {
