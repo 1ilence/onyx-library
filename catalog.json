@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-23T01:20:03Z",
+    "updated":  "2026-12-23T02:37:31Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -64,22 +64,37 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Por ahora, dos peleadores con cuerpo físico en el ring, solo o con un amigo.",
+                      "subtitle":  "Boxeo 1 contra 1. Movés a tu peleador con el joystick, en guardia, solo o en el ring con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Los dos peleadores están en guardia, con un marcador y un círculo rojo o azul para saber quién es quién, y tienen cuerpo físico: en Jugar solo podés empujarlos con las teclas de prueba y ver cómo se tambalean, caen y se levantan. Todavía no caminan ni pelean.",
-                      "version":  "0.4.0",
-                      "released":  "2026-12-23T01:20:03Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.4.0/knockoutlegends-0.4.0.zip",
-                      "sha256":  "14b457bf3a64e69e99927f6cce789fb1770eddde15417dcfcac746bceb33fcda",
-                      "size":  48169548,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. En Jugar solo movés a tu peleador con un joystick de Xbox o de PlayStation, siempre en guardia y mirando al rival, con una cámara que sigue a los dos y un panel que muestra cada botón. Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan. Online todavía no se mueven y los golpes todavía no salen: llegan más adelante.",
+                      "version":  "0.5.0",
+                      "released":  "2026-12-23T02:37:31Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.5.0/knockoutlegends-0.5.0.zip",
+                      "sha256":  "90e208830cbb9e123dc00afe262b1582d187d9e312ecf9c52c98ba3eeee1d037",
+                      "size":  48274995,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Para jugar online, los dos tienen que tener la 0.4.0. En Jugar solo: E empuja, Tab cambia de peleador, flechas suben y bajan la fuerza, 0 lo tira y 1 lo levanta.\n• Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan\n• Teclas de prueba en Jugar solo",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.5.0. Por ahora se camina solo en Jugar solo; online llega más adelante. Los golpes todavía no salen: el panel muestra cuál sería. F1 oculta el panel.\n• Movés a tu peleador con el joystick, siempre en guardia y mirando al rival\n• Cámara de transmisión que sigue a los dos\n• Panel de prueba que muestra cada botón y combinación",
                       "changelog":  [
+                                        {
+                                            "version":  "0.5.0",
+                                            "released":  "2026-12-23T02:37:31Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.5.0. Por ahora se camina solo en Jugar solo; online llega más adelante. Los golpes todavía no salen: el panel muestra cuál sería. F1 oculta el panel.",
+                                            "news":  [
+                                                         "Movés a tu peleador con el joystick, siempre en guardia y mirando al rival",
+                                                         "Cámara de transmisión que sigue a los dos",
+                                                         "Panel de prueba que muestra cada botón y combinación"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.4.0",
                                             "released":  "2026-12-23T01:20:03Z",
