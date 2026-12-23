@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-22T22:49:05Z",
+    "updated":  "2026-12-23T00:33:20Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -64,22 +64,36 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Por ahora, el menú y el ring, solo o con un amigo.",
+                      "subtitle":  "Boxeo 1 contra 1. Por ahora, los peleadores en el ring, solo o con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Todavía no hay pelea: los peleadores llegan en la próxima versión.",
-                      "version":  "0.2.0",
-                      "released":  "2026-12-22T22:49:05Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.2.0/knockoutlegends-0.2.0.zip",
-                      "sha256":  "459d3ad021d3303b3cd0df4ca370bc16eb125bf256250e7d9bd08f23f14ca5f6",
-                      "size":  37714698,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Los dos peleadores ya están en su esquina, en guardia, con un marcador y un círculo rojo o azul para saber quién es quién. Todavía no se mueven ni pelean.",
+                      "version":  "0.3.0",
+                      "released":  "2026-12-23T00:33:20Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.3.0/knockoutlegends-0.3.0.zip",
+                      "sha256":  "facc59fa5fbf99eded080327655118ded629b54a7b246812eece83220540f0b0",
+                      "size":  48158473,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Para jugar online, los dos tienen que tener la 0.2.0. Si tu amigo tiene la 0.1.0, no van a poder jugar juntos: que abra Onyx y toque Actualizar en Knockout Legends.\n\nTodavía sin peleadores: llegan en la próxima versión.\n• Menú principal: Jugar solo y Jugar online\n• Ring de boxeo\n• Jugar solo funciona sin internet",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.3.0. Si tu amigo tiene una versión anterior, que abra Onyx y toque Actualizar en Knockout Legends. Los peleadores todavía no se mueven.\n• Los peleadores ya están en el ring, en guardia\n• Marcador sobre la cabeza y círculo en el piso, rojo y azul, para saber quién es quién",
                       "changelog":  [
+                                        {
+                                            "version":  "0.3.0",
+                                            "released":  "2026-12-23T00:33:20Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.3.0. Si tu amigo tiene una versión anterior, que abra Onyx y toque Actualizar en Knockout Legends. Los peleadores todavía no se mueven.",
+                                            "news":  [
+                                                         "Los peleadores ya están en el ring, en guardia",
+                                                         "Marcador sobre la cabeza y círculo en el piso, rojo y azul, para saber quién es quién"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.2.0",
                                             "released":  "2026-12-22T22:49:05Z",
