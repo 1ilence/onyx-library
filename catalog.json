@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-23T00:33:20Z",
+    "updated":  "2026-12-23T01:20:03Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -64,22 +64,36 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Por ahora, los peleadores en el ring, solo o con un amigo.",
+                      "subtitle":  "Boxeo 1 contra 1. Por ahora, dos peleadores con cuerpo físico en el ring, solo o con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Los dos peleadores ya están en su esquina, en guardia, con un marcador y un círculo rojo o azul para saber quién es quién. Todavía no se mueven ni pelean.",
-                      "version":  "0.3.0",
-                      "released":  "2026-12-23T00:33:20Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.3.0/knockoutlegends-0.3.0.zip",
-                      "sha256":  "facc59fa5fbf99eded080327655118ded629b54a7b246812eece83220540f0b0",
-                      "size":  48158473,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Los dos peleadores están en guardia, con un marcador y un círculo rojo o azul para saber quién es quién, y tienen cuerpo físico: en Jugar solo podés empujarlos con las teclas de prueba y ver cómo se tambalean, caen y se levantan. Todavía no caminan ni pelean.",
+                      "version":  "0.4.0",
+                      "released":  "2026-12-23T01:20:03Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.4.0/knockoutlegends-0.4.0.zip",
+                      "sha256":  "14b457bf3a64e69e99927f6cce789fb1770eddde15417dcfcac746bceb33fcda",
+                      "size":  48169548,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Para jugar online, los dos tienen que tener la 0.3.0. Si tu amigo tiene una versión anterior, que abra Onyx y toque Actualizar en Knockout Legends. Los peleadores todavía no se mueven.\n• Los peleadores ya están en el ring, en guardia\n• Marcador sobre la cabeza y círculo en el piso, rojo y azul, para saber quién es quién",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.4.0. En Jugar solo: E empuja, Tab cambia de peleador, flechas suben y bajan la fuerza, 0 lo tira y 1 lo levanta.\n• Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan\n• Teclas de prueba en Jugar solo",
                       "changelog":  [
+                                        {
+                                            "version":  "0.4.0",
+                                            "released":  "2026-12-23T01:20:03Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.4.0. En Jugar solo: E empuja, Tab cambia de peleador, flechas suben y bajan la fuerza, 0 lo tira y 1 lo levanta.",
+                                            "news":  [
+                                                         "Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan",
+                                                         "Teclas de prueba en Jugar solo"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.3.0",
                                             "released":  "2026-12-23T00:33:20Z",
