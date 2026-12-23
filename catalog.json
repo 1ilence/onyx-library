@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-23T03:57:44Z",
+    "updated":  "2026-12-23T16:25:59Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -64,22 +64,37 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Movés a tu peleador con el joystick, en guardia, contra un bot o en el ring con un amigo.",
+                      "subtitle":  "Boxeo 1 contra 1. Movés a tu peleador con el joystick, en guardia, y empujás con el cuerpo, contra un bot o online con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo contra un bot, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. En Jugar solo movés a tu peleador con un joystick de Xbox o de PlayStation, siempre en guardia y mirando al rival, con una cámara que sigue a los dos y un panel que muestra cada botón. El bot se te acerca, se planta enfrente y te sigue en guardia; con la tecla B se queda quieto para practicar. Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan. Online todavía no se mueven, y los golpes y la defensa todavía no salen: llegan más adelante.",
-                      "version":  "0.6.0",
-                      "released":  "2026-12-23T03:57:44Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.6.0/knockoutlegends-0.6.0.zip",
-                      "sha256":  "7406146bf1f393d497ac02159b0cc3d6f82bdcd54501a4ab32d6c55e448b08c4",
-                      "size":  48278447,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo contra un bot, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Movés a tu peleador con un joystick de Xbox o de PlayStation, siempre en guardia y mirando al rival, con una cámara que sigue a los dos. Si caminás contra el rival, lo empujás con el cuerpo. En Jugar solo hay un panel que muestra cada botón. El bot se te acerca, se planta enfrente y te sigue en guardia; con la tecla B se queda quieto para practicar. Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan. Online, cada uno mueve al suyo y las caídas se ven igual en las dos pantallas. Los golpes y la defensa todavía no salen: llegan más adelante.",
+                      "version":  "0.7.0",
+                      "released":  "2026-12-23T16:25:59Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.7.0/knockoutlegends-0.7.0.zip",
+                      "sha256":  "86987d9e5d1940aea8dc0d6cbb5633333724a65b2a328dd6a378d0343506d75e",
+                      "size":  48288823,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Para jugar online, los dos tienen que tener la 0.6.0. El bot todavía no pega ni se defiende. Jugar solo sigue funcionando sin internet.\n• Jugar solo ya tiene rival: un bot que se te acerca y te sigue en guardia\n• Modo quieto para practicar, con la tecla B",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.7.0. Todavía no hay golpes: llegan en la próxima versión.\n• Online ya se mueven los dos, cada uno con su joystick\n• Podés empujar al rival con el cuerpo, online y contra el bot\n• Las caídas se ven igual en las dos pantallas",
                       "changelog":  [
+                                        {
+                                            "version":  "0.7.0",
+                                            "released":  "2026-12-23T16:25:59Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.7.0. Todavía no hay golpes: llegan en la próxima versión.",
+                                            "news":  [
+                                                         "Online ya se mueven los dos, cada uno con su joystick",
+                                                         "Podés empujar al rival con el cuerpo, online y contra el bot",
+                                                         "Las caídas se ven igual en las dos pantallas"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.6.0",
                                             "released":  "2026-12-23T03:57:44Z",
