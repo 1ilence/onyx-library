@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-29T04:46:05Z",
+    "updated":  "2026-12-29T16:27:29Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -64,22 +64,37 @@
                   {
                       "id":  "knockoutlegends",
                       "title":  "Knockout Legends",
-                      "subtitle":  "Boxeo 1 contra 1. Movés a tu peleador con el joystick, tirás piñas a la cabeza y al cuerpo, contra un bot o online con un amigo.",
+                      "subtitle":  "Boxeo 1 contra 1. Movés a tu peleador con el joystick, tirás piñas que se sienten, a la cabeza y al cuerpo, contra un bot o online con un amigo.",
                       "genre":  "Boxeo",
                       "tags":  [
                                    "Pelea",
                                    "Online",
                                    "1 contra 1"
                                ],
-                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo contra un bot, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Movés a tu peleador con un joystick de Xbox o de PlayStation, siempre en guardia y mirando al rival, con una cámara que sigue a los dos. Tirás jab, directo, gancho, overhand y uppercut con las dos manos, a la cabeza y al cuerpo, y un cartel dice qué golpe entró. Si caminás contra el rival, lo empujás con el cuerpo. En Jugar solo hay un panel que muestra cada botón. El bot se te acerca, te sigue en guardia y te tira jab y directo; con la tecla B se queda quieto para practicar. Los peleadores tienen cuerpo físico: se tambalean, caen y se levantan. Online, cada uno mueve al suyo, y los golpes y las caídas se ven igual en las dos pantallas. Los golpes todavía no lastiman ni se pueden bloquear: llega más adelante.",
-                      "version":  "0.8.0",
-                      "released":  "2026-12-29T04:46:05Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.8.0/knockoutlegends-0.8.0.zip",
-                      "sha256":  "2a8ede3efd6bdb5b3e759faf8e51f13130cc02ec8fe9731bc44a7a84ebd104a2",
-                      "size":  48489871,
+                      "description":  "Juego de boxeo 1 contra 1 para pelear con un amigo.\n\nPor ahora podés entrar al ring solo contra un bot, sin internet, o con un amigo: creás una sala, le pasás el código y entran los dos. Movés a tu peleador con un joystick de Xbox o de PlayStation, siempre en guardia y mirando al rival, con una cámara que sigue a los dos. Tirás jab, directo, gancho, overhand y uppercut con las dos manos, a la cabeza y al cuerpo, y un cartel dice qué golpe entró. Cada golpe se siente según su fuerza, con pausa, cámara, sonido, sudor y vibración, y el rival reacciona donde le pegaste. Si caminás contra el rival, lo empujás con el cuerpo. En Jugar solo hay un panel que muestra cada botón. El bot se te acerca, te sigue en guardia y te tira jab y directo; con la tecla B se queda quieto para practicar. Los peleadores tienen cuerpo físico: un golpe o un empujón los hacen tambalear, pero no los tiran. Online, cada uno mueve al suyo, y los golpes se ven igual en las dos pantallas. Los golpes todavía no lastiman ni se pueden bloquear: llega más adelante.",
+                      "version":  "0.9.0",
+                      "released":  "2026-12-29T16:27:29Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/knockoutlegends-v0.9.0/knockoutlegends-0.9.0.zip",
+                      "sha256":  "0b31391ee6251daa48e36a06256c575cfbd4eef0e5c096aa05d884be05283112",
+                      "size":  48590024,
                       "exe":  "KnockoutLegends.exe",
-                      "notes":  "Para jugar online, los dos tienen que tener la 0.8.0. Los golpes todavía no lastiman ni se pueden bloquear: llega en las próximas versiones.\n• Ya salen las piñas: jab, directo, gancho, overhand y uppercut, a la cabeza y al cuerpo\n• El bot te tira jab y directo\n• Online, los dos ven los mismos golpes",
+                      "notes":  "Para jugar online, los dos tienen que tener la 0.9.0. Los golpes todavía no lastiman ni se pueden bloquear: la defensa llega en la próxima versión.\n• Cada golpe se siente: pausa, cámara, sonido, sudor y vibración según la fuerza\n• El cuerpo reacciona donde le pegaron\n• Un golpe o un empujón hacen tambalear, ya no tiran",
                       "changelog":  [
+                                        {
+                                            "version":  "0.9.0",
+                                            "released":  "2026-12-29T16:27:29Z",
+                                            "stage":  "Etapa 1 – Prototipo",
+                                            "breaksOnline":  true,
+                                            "notes":  "Para jugar online, los dos tienen que tener la 0.9.0. Los golpes todavía no lastiman ni se pueden bloquear: la defensa llega en la próxima versión.",
+                                            "news":  [
+                                                         "Cada golpe se siente: pausa, cámara, sonido, sudor y vibración según la fuerza",
+                                                         "El cuerpo reacciona donde le pegaron",
+                                                         "Un golpe o un empujón hacen tambalear, ya no tiran"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.8.0",
                                             "released":  "2026-12-29T04:46:05Z",
