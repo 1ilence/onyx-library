@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-31T05:53:59Z",
+    "updated":  "2026-12-31T16:30:12Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,30 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés y saltás en una sala de prueba, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.2.0",
-                      "released":  "2026-12-31T05:53:59Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.2.0/wizardgame-0.2.0.zip",
-                      "sha256":  "e67b99b12f8794c43bae2cdedc1274df11cbf96859ded462490ef366a5dc7a12",
-                      "size":  37958278,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés y saltás con tu varita en la mano por una sala de prueba, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
+                      "version":  "0.3.0",
+                      "released":  "2026-12-31T16:30:12Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.3.0/wizardgame-0.3.0.zip",
+                      "sha256":  "35034c701a8e00591460ee4b1b404ba691fbfa9b76e0d1596d4e3bbe15aaef88",
+                      "size":  38022636,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Ya podés caminar, correr y saltar con tu personaje en una sala de prueba, y ver a tus amigos moverse.\n• JUGAR SOLO: entrás sin sala y sin internet.\n• Menú nuevo, con el castillo girando de fondo.\n• Con Esc abrís la pausa y volvés al menú.",
+                      "notes":  "• Tu personaje ya tiene su varita en la mano.\n• Cámara nueva: mirás alrededor con el mouse.\n• La sala de prueba quedó vacía y clara, con líneas cada metro en el piso, lista para probar los hechizos.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.3.0",
+                                            "released":  "2026-12-31T16:30:12Z",
+                                            "stage":  "Varita en la mano",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Tu personaje ya tiene su varita en la mano.",
+                                                         "Cámara nueva: mirás alrededor con el mouse.",
+                                                         "La sala de prueba quedó vacía y clara, con líneas cada metro en el piso, lista para probar los hechizos."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.2.0",
                                             "released":  "2026-12-31T05:53:59Z",
