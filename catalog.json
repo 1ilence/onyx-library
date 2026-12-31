@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-31T16:30:12Z",
+    "updated":  "2026-12-31T16:39:39Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -260,14 +260,29 @@
                                    "1–4 jugadores"
                                ],
                       "description":  "Prototipo en marcha. Por ahora caminás, corrés y saltás con tu varita en la mano por una sala de prueba, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.3.0",
-                      "released":  "2026-12-31T16:30:12Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.3.0/wizardgame-0.3.0.zip",
-                      "sha256":  "35034c701a8e00591460ee4b1b404ba691fbfa9b76e0d1596d4e3bbe15aaef88",
-                      "size":  38022636,
+                      "version":  "0.4.0",
+                      "released":  "2026-12-31T16:39:39Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.4.0/wizardgame-0.4.0.zip",
+                      "sha256":  "2a9f0df3de3e3b4f6092e64781f2988ed352581f3025624420d0e022b2a3e75a",
+                      "size":  38237067,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Tu personaje ya tiene su varita en la mano.\n• Cámara nueva: mirás alrededor con el mouse.\n• La sala de prueba quedó vacía y clara, con líneas cada metro en el piso, lista para probar los hechizos.",
+                      "notes":  "• Mantené el clic izquierdo para apuntar: aparece la mira y tu personaje levanta la varita.\n• Al apuntar, la cámara se acerca y caminás de costado sin dejar de mirar al blanco.\n• Tus amigos ven hacia dónde apuntás.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.4.0",
+                                            "released":  "2026-12-31T16:39:39Z",
+                                            "stage":  "Apuntar",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Mantené el clic izquierdo para apuntar: aparece la mira y tu personaje levanta la varita.",
+                                                         "Al apuntar, la cámara se acerca y caminás de costado sin dejar de mirar al blanco.",
+                                                         "Tus amigos ven hacia dónde apuntás."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.3.0",
                                             "released":  "2026-12-31T16:30:12Z",
