@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-30T08:11:08Z",
+    "updated":  "2026-12-31T04:49:59Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -247,6 +247,45 @@
                                   "from":  "#5a0f12",
                                   "to":  "#07080c",
                                   "glow":  "#ff3b3b"
+                              }
+                  },
+                  {
+                      "id":  "wizardgame",
+                      "title":  "Wizard Game",
+                      "subtitle":  "Una escuela de magia para recorrer con amigos.",
+                      "genre":  "Magia online",
+                      "tags":  [
+                                   "Magia",
+                                   "Online",
+                                   "2–4 jugadores"
+                               ],
+                      "description":  "Primera base del juego. Por ahora creás una sala con tu nombre, pasás el código y tus amigos aparecen en la lista.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
+                      "version":  "0.1.0",
+                      "released":  "2026-12-31T04:49:59Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.1.0/wizardgame-0.1.0.zip",
+                      "sha256":  "ac686c6d00cfc6e0b35e62cc69509f05902249f9b06fe8375df4c66aae7770b5",
+                      "size":  36206515,
+                      "exe":  "WizardGame.exe",
+                      "notes":  "• Creás una sala y tus amigos entran con el código, hasta 4 jugadores",
+                      "changelog":  [
+                                        {
+                                            "version":  "0.1.0",
+                                            "released":  "2026-12-31T04:49:59Z",
+                                            "stage":  "Base",
+                                            "breaksOnline":  false,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Creás una sala y tus amigos entran con el código, hasta 4 jugadores"
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        }
+                                    ],
+                      "art":  {
+                                  "from":  "#12305f",
+                                  "to":  "#070d14",
+                                  "glow":  "#ff8b45"
                               }
                   }
               ]
