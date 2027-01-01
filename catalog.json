@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2026-12-31T16:39:39Z",
+    "updated":  "2027-01-01T21:18:27Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -260,14 +260,29 @@
                                    "1–4 jugadores"
                                ],
                       "description":  "Prototipo en marcha. Por ahora caminás, corrés y saltás con tu varita en la mano por una sala de prueba, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.4.0",
-                      "released":  "2026-12-31T16:39:39Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.4.0/wizardgame-0.4.0.zip",
-                      "sha256":  "2a9f0df3de3e3b4f6092e64781f2988ed352581f3025624420d0e022b2a3e75a",
-                      "size":  38237067,
+                      "version":  "0.5.0",
+                      "released":  "2027-01-01T21:18:27Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.5.0/wizardgame-0.5.0.zip",
+                      "sha256":  "e2209f1d92586d501d2f19f616425972c4d8c3e9a0c7bb457f15ab9771cf7a79",
+                      "size":  38371374,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Mantené el clic izquierdo para apuntar: aparece la mira y tu personaje levanta la varita.\n• Al apuntar, la cámara se acerca y caminás de costado sin dejar de mirar al blanco.\n• Tus amigos ven hacia dónde apuntás.",
+                      "notes":  "• Tres muñecos de entrenamiento en la sala, cada uno más lejos que el otro.\n• Barriles, cajas, un balde, jarras y botellas para practicar.\n• La mira se pone dorada cuando apuntás a algo que se puede hechizar.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.5.0",
+                                            "released":  "2027-01-01T21:18:27Z",
+                                            "stage":  "Muñecos y objetos",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Tres muñecos de entrenamiento en la sala, cada uno más lejos que el otro.",
+                                                         "Barriles, cajas, un balde, jarras y botellas para practicar.",
+                                                         "La mira se pone dorada cuando apuntás a algo que se puede hechizar."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.4.0",
                                             "released":  "2026-12-31T16:39:39Z",
