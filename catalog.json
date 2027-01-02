@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2027-01-02T07:07:16Z",
+    "updated":  "2027-01-02T07:24:38Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,33 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico y cuatro hechizos con tu varita en una sala de prueba con muñecos, objetos y salud, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, lo que hace cada hechizo y los duelos llegan en las próximas versiones.",
-                      "version":  "0.9.0",
-                      "released":  "2027-01-02T07:07:16Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.9.0/wizardgame-0.9.0.zip",
-                      "sha256":  "9ce7f7ab2b1d8bf3923c8acb1f2928b560771b03e0a4370db1ae64c25975947e",
-                      "size":  38959247,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico y cuatro hechizos con tu varita, y te cubrís con el escudo, en una sala de prueba con muñecos, objetos y salud, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, lo que hace cada hechizo y los duelos llegan en las próximas versiones.",
+                      "version":  "0.10.0",
+                      "released":  "2027-01-02T07:24:38Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.10.0/wizardgame-0.10.0.zip",
+                      "sha256":  "375d2f6b580ab7dbde6b5275ce0ac4f40a4eaa6ac628201df42d8d0fe8fe6652",
+                      "size":  39213662,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Llevás cuatro hechizos, en las teclas 1 a 4: Elevar, Empujar, Fuego largo y Congelar.\n• Abajo a la derecha ves cada uno con su icono y los segundos que faltan para volver a usarlo.\n• Cada hechizo sale con el color de su tipo: amarillo control, violeta fuerza, rojo daño.\n• Por ahora solo sacuden al muñeco: lo que hace cada uno llega en las próximas versiones.",
+                      "notes":  "• Escudo, en la tecla Q: dura un segundo y frena cualquier hechizo.\n• Si lo levantás justo cuando te llega el ataque, se lo devolvés al que lo lanzó.\n• Si mantenés Q apretada al frenar, contraatacás y dejás aturdido al rival tres segundos.\n• El aturdido recibe el doble de daño.\n• La tecla de prueba G ahora hace que te ataque el muñeco más cercano, para practicar el escudo. Se sacude un segundo antes.\n• Sale la tecla de prueba H.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.10.0",
+                                            "released":  "2027-01-02T07:24:38Z",
+                                            "stage":  "Escudo y aturdir",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Escudo, en la tecla Q: dura un segundo y frena cualquier hechizo.",
+                                                         "Si lo levantás justo cuando te llega el ataque, se lo devolvés al que lo lanzó.",
+                                                         "Si mantenés Q apretada al frenar, contraatacás y dejás aturdido al rival tres segundos.",
+                                                         "El aturdido recibe el doble de daño.",
+                                                         "La tecla de prueba G ahora hace que te ataque el muñeco más cercano, para practicar el escudo. Se sacude un segundo antes.",
+                                                         "Sale la tecla de prueba H."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.9.0",
                                             "released":  "2027-01-02T07:07:16Z",
