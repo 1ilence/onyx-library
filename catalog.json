@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2027-01-02T06:13:01Z",
+    "updated":  "2027-01-02T06:36:14Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,32 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás con tu varita y hacés el movimiento de lanzar en una sala de prueba con muñecos y objetos, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.6.0",
-                      "released":  "2027-01-02T06:13:01Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.6.0/wizardgame-0.6.0.zip",
-                      "sha256":  "4e6c3c672e65ab52bb26c4ec8033f220834267423c5318b45a5287a59bf9d63d",
-                      "size":  38637639,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico con tu varita en una sala de prueba con muñecos y objetos, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los demás hechizos y los duelos llegan en las próximas versiones.",
+                      "version":  "0.7.0",
+                      "released":  "2027-01-02T06:36:14Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.7.0/wizardgame-0.7.0.zip",
+                      "sha256":  "7ce4a9da43ac8a3982e8364b1bb3f3266ccbcb55fb5090b641e058d15ccfad6d",
+                      "size":  38707578,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Al soltar el clic, tu personaje hace el movimiento de lanzar, quieto o caminando. El hechizo todavía no sale.\n• Movimiento de recibir un golpe. Para verlo, tocá la G.\n• Quedar aturdido: tres segundos sin caminar, saltar ni apuntar. Para verlo, tocá la H.\n• La capa cuelga cuando el personaje se inclina.\n• Tus amigos ven los tres movimientos.",
+                      "notes":  "• Sale tu primer hechizo: mantené el clic para apuntar y soltalo. Un destello dorado viaja desde la varita hasta donde apuntás.\n• Los muñecos se sacuden cuando les pegás.\n• Los barriles, las cajas y las botellas salen empujados. Los livianos van más lejos.\n• También les pega a tus amigos. Todavía no saca salud.\n• La mira se pone dorada también sobre los otros jugadores.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.7.0",
+                                            "released":  "2027-01-02T06:36:14Z",
+                                            "stage":  "Ataque básico",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Sale tu primer hechizo: mantené el clic para apuntar y soltalo. Un destello dorado viaja desde la varita hasta donde apuntás.",
+                                                         "Los muñecos se sacuden cuando les pegás.",
+                                                         "Los barriles, las cajas y las botellas salen empujados. Los livianos van más lejos.",
+                                                         "También les pega a tus amigos. Todavía no saca salud.",
+                                                         "La mira se pone dorada también sobre los otros jugadores."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.6.0",
                                             "released":  "2027-01-02T06:13:01Z",
