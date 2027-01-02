@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2027-01-01T21:18:27Z",
+    "updated":  "2027-01-02T06:13:01Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,32 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés y saltás con tu varita en la mano por una sala de prueba, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.5.0",
-                      "released":  "2027-01-01T21:18:27Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.5.0/wizardgame-0.5.0.zip",
-                      "sha256":  "e2209f1d92586d501d2f19f616425972c4d8c3e9a0c7bb457f15ab9771cf7a79",
-                      "size":  38371374,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás con tu varita y hacés el movimiento de lanzar en una sala de prueba con muñecos y objetos, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los hechizos y los duelos llegan en las próximas versiones.",
+                      "version":  "0.6.0",
+                      "released":  "2027-01-02T06:13:01Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.6.0/wizardgame-0.6.0.zip",
+                      "sha256":  "4e6c3c672e65ab52bb26c4ec8033f220834267423c5318b45a5287a59bf9d63d",
+                      "size":  38637639,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Tres muñecos de entrenamiento en la sala, cada uno más lejos que el otro.\n• Barriles, cajas, un balde, jarras y botellas para practicar.\n• La mira se pone dorada cuando apuntás a algo que se puede hechizar.",
+                      "notes":  "• Al soltar el clic, tu personaje hace el movimiento de lanzar, quieto o caminando. El hechizo todavía no sale.\n• Movimiento de recibir un golpe. Para verlo, tocá la G.\n• Quedar aturdido: tres segundos sin caminar, saltar ni apuntar. Para verlo, tocá la H.\n• La capa cuelga cuando el personaje se inclina.\n• Tus amigos ven los tres movimientos.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.6.0",
+                                            "released":  "2027-01-02T06:13:01Z",
+                                            "stage":  "Lanzar, golpes y aturdido",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Al soltar el clic, tu personaje hace el movimiento de lanzar, quieto o caminando. El hechizo todavía no sale.",
+                                                         "Movimiento de recibir un golpe. Para verlo, tocá la G.",
+                                                         "Quedar aturdido: tres segundos sin caminar, saltar ni apuntar. Para verlo, tocá la H.",
+                                                         "La capa cuelga cuando el personaje se inclina.",
+                                                         "Tus amigos ven los tres movimientos."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.5.0",
                                             "released":  "2027-01-01T21:18:27Z",
