@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2027-01-02T06:43:04Z",
+    "updated":  "2027-01-02T07:07:16Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,31 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico con tu varita en una sala de prueba con muñecos, objetos y salud, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los demás hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.8.0",
-                      "released":  "2027-01-02T06:43:04Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.8.0/wizardgame-0.8.0.zip",
-                      "sha256":  "44ba27343eb8c031332b672ce1d507d288f0ef39db567fe2c9e626a26d3f5b73",
-                      "size":  38881029,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico y cuatro hechizos con tu varita en una sala de prueba con muñecos, objetos y salud, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, lo que hace cada hechizo y los duelos llegan en las próximas versiones.",
+                      "version":  "0.9.0",
+                      "released":  "2027-01-02T07:07:16Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.9.0/wizardgame-0.9.0.zip",
+                      "sha256":  "9ce7f7ab2b1d8bf3923c8acb1f2928b560771b03e0a4370db1ae64c25975947e",
+                      "size":  38959247,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Tenés salud: la ves abajo a la izquierda. Cada ataque básico saca un 5 %.\n• Arriba aparece la salud del muñeco o del jugador al que le apuntás.\n• Sin salud te desmayás. A los cuatro segundos volvés al lugar donde apareciste, con toda la salud.\n• Los muñecos caen con diez ataques y después se levantan.\n• Vuelve la tecla de prueba G: recibir un golpe del 20 %, para probar la salud jugando solo.",
+                      "notes":  "• Llevás cuatro hechizos, en las teclas 1 a 4: Elevar, Empujar, Fuego largo y Congelar.\n• Abajo a la derecha ves cada uno con su icono y los segundos que faltan para volver a usarlo.\n• Cada hechizo sale con el color de su tipo: amarillo control, violeta fuerza, rojo daño.\n• Por ahora solo sacuden al muñeco: lo que hace cada uno llega en las próximas versiones.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.9.0",
+                                            "released":  "2027-01-02T07:07:16Z",
+                                            "stage":  "Cuatro hechizos",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Llevás cuatro hechizos, en las teclas 1 a 4: Elevar, Empujar, Fuego largo y Congelar.",
+                                                         "Abajo a la derecha ves cada uno con su icono y los segundos que faltan para volver a usarlo.",
+                                                         "Cada hechizo sale con el color de su tipo: amarillo control, violeta fuerza, rojo daño.",
+                                                         "Por ahora solo sacuden al muñeco: lo que hace cada uno llega en las próximas versiones."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.8.0",
                                             "released":  "2027-01-02T06:43:04Z",
