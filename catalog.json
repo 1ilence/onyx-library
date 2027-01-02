@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "store":  "Onyx",
-    "updated":  "2027-01-02T06:36:14Z",
+    "updated":  "2027-01-02T06:43:04Z",
     "launcher":  {
                      "version":  "1.4.0",
                      "url":  "https://github.com/1ilence/onyx/releases/download/v1.4.0/Onyx.zip",
@@ -259,15 +259,32 @@
                                    "Online",
                                    "1–4 jugadores"
                                ],
-                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico con tu varita en una sala de prueba con muñecos y objetos, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los demás hechizos y los duelos llegan en las próximas versiones.",
-                      "version":  "0.7.0",
-                      "released":  "2027-01-02T06:36:14Z",
-                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.7.0/wizardgame-0.7.0.zip",
-                      "sha256":  "7ce4a9da43ac8a3982e8364b1bb3f3266ccbcb55fb5090b641e058d15ccfad6d",
-                      "size":  38707578,
+                      "description":  "Prototipo en marcha. Por ahora caminás, corrés, apuntás y lanzás el ataque básico con tu varita en una sala de prueba con muñecos, objetos y salud, solo o con hasta tres amigos que entran con tu código.\n\nTítulo provisorio. El castillo, los demás hechizos y los duelos llegan en las próximas versiones.",
+                      "version":  "0.8.0",
+                      "released":  "2027-01-02T06:43:04Z",
+                      "url":  "https://github.com/1ilence/onyx-library/releases/download/wizardgame-v0.8.0/wizardgame-0.8.0.zip",
+                      "sha256":  "44ba27343eb8c031332b672ce1d507d288f0ef39db567fe2c9e626a26d3f5b73",
+                      "size":  38881029,
                       "exe":  "WizardGame.exe",
-                      "notes":  "• Sale tu primer hechizo: mantené el clic para apuntar y soltalo. Un destello dorado viaja desde la varita hasta donde apuntás.\n• Los muñecos se sacuden cuando les pegás.\n• Los barriles, las cajas y las botellas salen empujados. Los livianos van más lejos.\n• También les pega a tus amigos. Todavía no saca salud.\n• La mira se pone dorada también sobre los otros jugadores.",
+                      "notes":  "• Tenés salud: la ves abajo a la izquierda. Cada ataque básico saca un 5 %.\n• Arriba aparece la salud del muñeco o del jugador al que le apuntás.\n• Sin salud te desmayás. A los cuatro segundos volvés al lugar donde apareciste, con toda la salud.\n• Los muñecos caen con diez ataques y después se levantan.\n• Vuelve la tecla de prueba G: recibir un golpe del 20 %, para probar la salud jugando solo.",
                       "changelog":  [
+                                        {
+                                            "version":  "0.8.0",
+                                            "released":  "2027-01-02T06:43:04Z",
+                                            "stage":  "Salud y daño",
+                                            "breaksOnline":  true,
+                                            "notes":  "",
+                                            "news":  [
+                                                         "Tenés salud: la ves abajo a la izquierda. Cada ataque básico saca un 5 %.",
+                                                         "Arriba aparece la salud del muñeco o del jugador al que le apuntás.",
+                                                         "Sin salud te desmayás. A los cuatro segundos volvés al lugar donde apareciste, con toda la salud.",
+                                                         "Los muñecos caen con diez ataques y después se levantan.",
+                                                         "Vuelve la tecla de prueba G: recibir un golpe del 20 %, para probar la salud jugando solo."
+                                                     ],
+                                            "fixes":  [
+
+                                                      ]
+                                        },
                                         {
                                             "version":  "0.7.0",
                                             "released":  "2027-01-02T06:36:14Z",
